@@ -66,7 +66,7 @@ ob_start();
                     <i class="bi bi-arrow-counterclockwise me-1"></i>Clear
                 </button>
                 <?php if (isset($astaff)): ?>
-                    <a href="<?= BASE_URL ?>staffcontroller" class="btn btn-outline-secondary btn-cancel">Cancel</a>
+                    <a href="<?= BASE_URL ?>staffcontroller" class="btn btn-outline-secondary">Cancel</a>
                 <?php endif; ?>
             </div>
         </form>
@@ -132,16 +132,6 @@ ob_start();
     </div>
 </div>
 
-<style>
-.btn-cancel {
-    --bs-btn-hover-bg: #dc3545;
-    --bs-btn-hover-border-color: #dc3545;
-    --bs-btn-hover-color: #fff;
-    --bs-btn-active-bg: #bb2d3b;
-    --bs-btn-active-border-color: #bb2d3b;
-    --bs-btn-active-color: #fff;
-}
-</style>
  
 <?php
 $content = ob_get_clean();
